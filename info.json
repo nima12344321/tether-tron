@@ -1,6 +1,6 @@
 {
-  "name": "Tether fake",
-  "symbol": "TUSD-fake",
+  "name": "Tether Fake",
+  "symbol": "TUSD-FAKE",
   "type": "TRC20",
   "network": "TRON",
   "network_type": "mainnet",
@@ -9,7 +9,8 @@
   "official_tether": false,
   "affiliated_with_tether_limited": false,
   "is_test_token": false,
-  "purpose": "Independent blockchain and wallet compatibility testing",
-  "description": "Independent token. Not official USDT and not affiliated with Tether Limited.",
+  "is_official_usdt": false,
+  "purpose": "Independent educational blockchain project",
+  "description": "Unofficial fake token. Not real USDT, not backed by Tether Limited and has no guaranteed monetary value.",
   "license": "MIT"
 }
